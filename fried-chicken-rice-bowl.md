@@ -24,7 +24,7 @@ Uses leftover fried chicken. Quick-pickled red cabbage and chipotle sour cream b
 
 ## Method
 
-1. **Pickle the cabbage.** In a mug or small bowl, stir the vinegar, sugar, and salt until the sugar dissolves. Add the cabbage and squeeze it a few times with your fingers. Let it sit 15-20 minutes, tossing once. Add the cucumber for the last 5 minutes, then drain.
+1. **Pickle the cabbage.** In a mug or small bowl, stir the vinegar, sugar, and salt until the sugar dissolves. Add the cabbage and squeeze it a few times with your fingers. Let it sit 15-20 minutes, tossing once. Add the cucumber for the last 5 minutes, then drain. If using sesame oil, toss in 1/4 teaspoon or less after draining. Adding it earlier keeps the vinegar from soaking in.
 2. **Reheat the chicken.** Heat in an air fryer or oven at 375 F for 8-10 minutes so it stays crisp. Don't microwave it.
 3. **Make the sauce.** Thin the chipotle sour cream with lime juice or rice vinegar and a little water until you can drizzle it. Add a pinch of salt or a little honey if it's very smoky.
 4. **Scramble the eggs.**
@@ -33,7 +33,7 @@ Uses leftover fried chicken. Quick-pickled red cabbage and chipotle sour cream b
 ## Notes
 
 - **Pickling:** Marinate the cabbage rather than dressing it at serving. Raw red cabbage stays tough and chewy without time in the acid. Adding the cucumber late keeps it crunchy.
-- **Sesame oil:** Use it on the rice, eggs, or pickles (1/4 teaspoon or less), but keep it out of the chipotle sauce. Sesame and chipotle taste muddy together.
+- **Sesame oil:** Use it on the rice, eggs, or pickles (1/4 teaspoon or less, after draining), but keep it out of the chipotle sauce. Sesame and chipotle taste muddy together.
 - **Seasoned rice vinegar** already has sugar and salt, so skip those or use half.
 - **No chipotle sour cream?** Use spicy mayo: 1 tablespoon mayo, 1-2 teaspoons gochujang or sriracha, and a squeeze of lime.
 - If the bowl tastes flat, add a few drops of soy sauce to the rice.
